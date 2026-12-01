@@ -1,0 +1,24 @@
+# Direction artistique « Courant » : papier froid, encre presque noire, et un seul accent, le jaune
+# de la signalisation électrique, réservé aux chiffres clés. Titres et chiffres en Bahnschrift, la
+# police DIN de Windows, celle des étiquettes techniques et des appareils de mesure.
+[theme]
+base = "light"
+backgroundColor = "#F4F5F2"
+secondaryBackgroundColor = "#E8EAE5"
+textColor = "#14181B"
+primaryColor = "#14181B"
+borderColor = "#D3D6CF"
+font = "'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', sans-serif"
+headingFont = "Bahnschrift, 'DIN Alternate', 'Segoe UI', system-ui, sans-serif"
+codeFont = "Consolas, 'SF Mono', Menlo, monospace"
+baseRadius = "0.4rem"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+# sert le dossier static/ (fond de carte) : la carte s'affiche sans connexion internet
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
